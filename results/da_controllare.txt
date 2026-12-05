@@ -1,0 +1,30 @@
+1 Q03 qwen lingua stimata: en 
+ The listing C001-de matches your request for a used smartphone in good condition ("Gebrauchtes Smartphone in gutem Zustand") located in Berlin for 203 EUR [C001-de]. Additionally, the listing C001-it offers a "Smartphone Usato Funzionante - Ottimo Stato" (Used Working Smartphone - Excellent Condition) in Turin for 202 EUR [C001-it]. Both devices are described as fully functional with good physical condition. The other listings either have broken screens or are in different languages/cities that may not be as relevant to your specific phrasing. 
+
+1 Q08 claude lingua stimata: en 
+ The question is written in Italian, so I answer in Italian. Three listings offer slim built-in washing machines: [C079-it] in Milano at 144 EUR, a Bosch in excellent condition about 4 years old; [C079-es] in Málaga at 143 EUR, also a Bosch of about 4 years, in perfect working order; and [C079-en] in Liverpool at 97 EUR, a slimline built-in machine reliable for five years with minor wear on the door seal. All three are suitable for built-in installation in a kitchen, and the Liverpool listing is the cheapest option. The listings do not specify the exact dimensions, so you should check that the machine fits your kitchen space before buying. 
+
+1 Q14 claude lingua stimata: it 
+ Sì, c'è un trapano avvitatore a batteria in ottime condizioni a Madrid, al prezzo di 29 EUR: include due batterie agli ioni di litio e il caricatore, e ha circa 3 anni di utilizzo senza usura visibile [C230-es]. Non ho trovato altri trapani inalámbrici tra gli annunci disponibili; gli altri risultati sono auricolari, altoparlanti e caricatori a induzione, che non corrispondono alla richiesta. 
+
+1 Q16 qwen lingua stimata: en 
+ Due listings match your request for a light and foldable stroller: one in Leipzig for 27 EUR [C176-de] and another in Stuttgart for 30 EUR [C188-de]. Both are described as lightweight or foldable models in good condition. Additionally, there is a listing in Zaragoza for a lightweight pram (paseador) at 93 EUR [C176-es], though this may differ from a standard stroller. The other listings refer to a car seat [C179-de] and a bicycle [C192-de], which do not fit the criteria. 
+
+1 Q19 qwen lingua stimata: en 
+ The listing C227-en matches your request for a cordless lawn mower, offering a used battery-powered model in Edinburgh for 154 EUR. It is described as being in good working condition with minor cosmetic wear. No other listings in the provided results are cordless lawn mowers; C226-en is an electric corded mower, while the others are different garden tools or appliances. 
+
+2 Q03 qwen lingua stimata: en 
+ The listing C001-de matches your request for a used smartphone in good condition ("Gebrauchtes Smartphone in gutem Zustand") located in Berlin for 203 EUR [C001-de]. Additionally, the listing C001-it offers a "Smartphone Usato Funzionante - Ottimo Stato" (Used Working Smartphone - Excellent Condition) in Turin for 202 EUR [C001-it]. Both devices are described as fully functional with good physical condition. 
+
+2 Q08 claude lingua stimata: en 
+ The listings include three slim built-in washing machines that match your request: a Bosch in Milano at 144 EUR in very good condition [C079-it], a Bosch in Málaga at 143 EUR in perfect working order [C079-es], and a slimline built-in model in Liverpool at 97 EUR with minor door-seal wear [C079-en]. The Liverpool machine is the cheapest option and is described as reliable and in good working order. The two Bosch machines are about four years old and fully functional, but they cost nearly 50 EUR more. The compact dishwashers [C081-es] and [C081-it] are not washing machines, so they don't fit your request. 
+
+2 Q14 claude lingua stimata: it 
+ Sì, c'è un taladro atornillador inalámbrico in vendita a Madrid per 29 EUR: si tratta di un modello a batteria di marca reconocida, con due baterías de iones de litio e cargador incluido, in ottimo stato funzionale dopo circa 3 anni di uso [C230-es]. Non ci sono altri trapani inalámbricos tra i risultati; gli altri annunci riguardano auricolari, altoparlanti e caricabatterie a induzione. 
+
+2 Q16 qwen lingua stimata: en 
+ Due listings match your request for a light and foldable stroller: one in Leipzig for 27 EUR [C176-de] and another in Stuttgart for 30 EUR [C188-de]. Both are described as lightweight or foldable models in good condition. The listing from Zaragoza (C176-es) also offers a light, foldable baby walker, though it is in Spanish and priced at 93 EUR. No other listings fit the specific criteria of a stroller. 
+
+2 Q19 qwen lingua stimata: en 
+ The listing C227-en matches your request for a cordless lawn mower, offering a used battery-powered model in Edinburgh for 154 EUR. It is described as being in good working condition with minor cosmetic wear. No other listings in the provided results are cordless lawn mowers; C226-en is an electric corded mower, while the others are different garden tools or appliances. 
+

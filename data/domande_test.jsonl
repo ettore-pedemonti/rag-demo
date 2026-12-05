@@ -1,0 +1,20 @@
+{"id": "Q01", "domanda": "smartphone usato in buono stato", "lingua": "it", "concetto": "C001", "tipo": "parafrasi", "gemello": "C002", "gia_usata": true}
+{"id": "Q02", "domanda": "cellulare usato con batteria buona", "lingua": "it", "concetto": "C001", "tipo": "sinonimo assente", "gemello": "C002", "gia_usata": true}
+{"id": "Q03", "domanda": "gebrauchtes Smartphone in gutem Zustand", "lingua": "de", "concetto": "C001", "tipo": "altra lingua", "gemello": "C002", "gia_usata": true}
+{"id": "Q04", "domanda": "power bank 20000mAh", "lingua": "it", "concetto": "C022", "tipo": "sigla", "gemello": "C162", "gia_usata": true}
+{"id": "Q05", "domanda": "bici con telaio in carbonio per ciclismo su strada", "lingua": "it", "concetto": "C101", "tipo": "parafrasi", "gemello": "C102", "gia_usata": false}
+{"id": "Q06", "domanda": "TV grande per il salotto, almeno 50 pollici", "lingua": "it", "concetto": "C006", "tipo": "gemello", "gemello": "C005", "gia_usata": false}
+{"id": "Q07", "domanda": "auricolari bluetooth true wireless", "lingua": "it", "concetto": "C008", "tipo": "gemello", "gemello": "C007", "gia_usata": false}
+{"id": "Q08", "domanda": "lavatrice slim da incassare in cucina", "lingua": "it", "concetto": "C079", "tipo": "gemello", "gemello": "C078", "gia_usata": false}
+{"id": "Q09", "domanda": "macchina per l'espresso superautomatica", "lingua": "it", "concetto": "C093", "tipo": "gemello", "gemello": "C092", "gia_usata": false}
+{"id": "Q10", "domanda": "pc portatile per giocare", "lingua": "it", "concetto": "C027", "tipo": "parafrasi", "gemello": "C026", "gia_usata": false}
+{"id": "Q11", "domanda": "chiavetta USB 64GB", "lingua": "it", "concetto": "C037", "tipo": "sigla", "gemello": null, "gia_usata": false}
+{"id": "Q12", "domanda": "casco aperto per la vespa", "lingua": "it", "concetto": "C158", "tipo": "gemello", "gemello": "C157", "gia_usata": false}
+{"id": "Q13", "domanda": "sofá de piel de dos plazas", "lingua": "es", "concetto": "C052", "tipo": "altra lingua", "gemello": "C051", "gia_usata": false}
+{"id": "Q14", "domanda": "taladro inalámbrico", "lingua": "es", "concetto": "C230", "tipo": "altra lingua", "gemello": "C231", "gia_usata": false}
+{"id": "Q15", "domanda": "silla de coche para bebé", "lingua": "es", "concetto": "C179", "tipo": "altra lingua", "gemello": null, "gia_usata": false}
+{"id": "Q16", "domanda": "Kinderwagen leicht und zusammenklappbar", "lingua": "de", "concetto": "C176", "tipo": "altra lingua", "gemello": "C177", "gia_usata": false}
+{"id": "Q17", "domanda": "gebrauchte E-Gitarre", "lingua": "de", "concetto": "C202", "tipo": "altra lingua", "gemello": "C201", "gia_usata": false}
+{"id": "Q18", "domanda": "winter tyres for my car", "lingua": "en", "concetto": "C156", "tipo": "altra lingua", "gemello": "C155", "gia_usata": false}
+{"id": "Q19", "domanda": "cordless lawn mower", "lingua": "en", "concetto": "C227", "tipo": "altra lingua", "gemello": "C226", "gia_usata": false}
+{"id": "Q20", "domanda": "external hard drive 1TB", "lingua": "en", "concetto": "C036", "tipo": "sigla", "gemello": null, "gia_usata": false}

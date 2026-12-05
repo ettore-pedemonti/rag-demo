@@ -1,0 +1,101 @@
+id,lingua_domanda,tipo,gia_usata,metodo,giusti,gemelli,lingue_trovate,ms_mediana,primi5
+Q01,it,parafrasi,True,vettoriale,3,2,en es it,21.32,C001-it C001-en C001-es C002-en C002-it
+Q01,it,parafrasi,True,istruzione,4,0,de en es it,22.44,C001-it C001-en C001-de C001-es C015-it
+Q01,it,parafrasi,True,bm25,1,0,it,0.7,C001-it C199-it C225-it C128-it C021-it
+Q01,it,parafrasi,True,ibrida,4,0,de en es it,23.86,C001-it C001-de C021-it C001-en C001-es
+Q01,it,parafrasi,True,ibrida+istr,3,0,de en it,32.41,C001-it C001-de C021-it C001-en C015-it
+Q02,it,sinonimo assente,True,vettoriale,2,0,es it,31.61,C001-it C001-es C022-es C161-en C162-it
+Q02,it,sinonimo assente,True,istruzione,1,0,it,33.8,C022-es C103-it C161-de C161-en C001-it
+Q02,it,sinonimo assente,True,bm25,1,0,it,0.71,C113-it C001-it C007-it C026-it C114-it
+Q02,it,sinonimo assente,True,ibrida,1,0,it,34.26,C001-it C003-it C026-it C007-it C103-it
+Q02,it,sinonimo assente,True,ibrida+istr,1,0,it,36.21,C001-it C103-it C007-it C227-it C003-it
+Q03,de,altra lingua,True,vettoriale,4,0,de en es it,29.55,C001-it C001-es C001-en C001-de C015-it
+Q03,de,altra lingua,True,istruzione,4,1,de en es it,32.82,C001-en C001-de C001-it C001-es C002-it
+Q03,de,altra lingua,True,bm25,1,0,de,0.76,C001-de C090-de C205-de C203-de C159-de
+Q03,de,altra lingua,True,ibrida,4,1,de en es it,33.81,C001-de C001-it C001-en C001-es C002-es
+Q03,de,altra lingua,True,ibrida+istr,3,2,de en it,36.94,C001-de C001-en C001-it C002-it C002-es
+Q04,it,sigla,True,vettoriale,4,1,de en es it,27.76,C022-it C022-es C022-de C022-en C162-it
+Q04,it,sigla,True,istruzione,4,1,de en es it,30.87,C022-it C022-es C022-de C022-en C162-it
+Q04,it,sigla,True,bm25,4,0,de en es it,0.4,C022-es C022-it C022-en C046-en C022-de
+Q04,it,sigla,True,ibrida,4,0,de en es it,33.72,C022-it C022-es C022-en C022-de C046-en
+Q04,it,sigla,True,ibrida+istr,4,0,de en es it,35.1,C022-it C022-es C022-en C022-de C001-es
+Q05,it,parafrasi,False,vettoriale,3,2,en es it,30.6,C101-it C101-es C102-it C101-en C102-es
+Q05,it,parafrasi,False,istruzione,3,2,en es it,33.32,C101-it C101-es C102-it C101-en C102-es
+Q05,it,parafrasi,False,bm25,1,0,it,1.17,C101-it C104-it C114-it C121-it C175-it
+Q05,it,parafrasi,False,ibrida,1,1,it,34.18,C101-it C104-it C102-it C114-it C121-it
+Q05,it,parafrasi,False,ibrida+istr,1,1,it,36.16,C101-it C104-it C102-it C114-it C120-it
+Q06,it,gemello,False,vettoriale,4,0,de en es it,32.67,C006-it C006-en C006-es C006-de C018-es
+Q06,it,gemello,False,istruzione,4,0,de en es it,34.95,C006-it C006-en C006-es C006-de C236-es
+Q06,it,gemello,False,bm25,1,1,it,0.97,C006-it C018-it C005-it C028-it C029-it
+Q06,it,gemello,False,ibrida,2,1,en it,35.47,C006-it C005-it C018-it C028-it C006-en
+Q06,it,gemello,False,ibrida+istr,1,1,it,37.55,C006-it C005-it C018-it C028-it C065-it
+Q07,it,gemello,False,vettoriale,2,1,es it,29.82,C008-it C012-es C167-it C007-it C008-es
+Q07,it,gemello,False,istruzione,2,2,es it,33.16,C008-it C008-es C007-de C007-it C012-es
+Q07,it,gemello,False,bm25,1,1,it,0.5,C008-it C007-it C024-en C012-it C033-it
+Q07,it,gemello,False,ibrida,1,1,it,31.76,C008-it C007-it C167-it C012-it C012-en
+Q07,it,gemello,False,ibrida+istr,1,2,it,31.09,C008-it C007-it C167-it C012-it C007-de
+Q08,it,gemello,False,vettoriale,2,0,es it,32.08,C079-it C079-es C082-en C081-es C091-es
+Q08,it,gemello,False,istruzione,3,0,en es it,32.68,C079-it C079-es C079-en C081-es C081-it
+Q08,it,gemello,False,bm25,1,1,it,0.88,C079-it C097-it C091-it C078-it C054-it
+Q08,it,gemello,False,ibrida,2,1,en it,35.81,C079-it C078-it C079-en C097-it C082-it
+Q08,it,gemello,False,ibrida+istr,2,1,en it,36.73,C079-it C079-en C097-it C082-it C078-it
+Q09,it,gemello,False,vettoriale,3,2,en es it,32.58,C093-en C092-it C093-it C092-en C093-es
+Q09,it,gemello,False,istruzione,4,1,de en es it,31.41,C093-en C093-it C093-es C092-it C093-de
+Q09,it,gemello,False,bm25,1,1,it,0.66,C163-it C213-it C092-it C093-it C175-it
+Q09,it,gemello,False,ibrida,2,1,en it,33.83,C092-it C093-en C093-it C213-it C163-it
+Q09,it,gemello,False,ibrida+istr,2,1,en it,38.01,C093-it C093-en C092-it C213-it C163-it
+Q10,it,parafrasi,False,vettoriale,3,0,en es it,26.33,C027-it C027-es C013-en C027-en C018-it
+Q10,it,parafrasi,False,istruzione,2,0,es it,34.55,C027-it C027-es C018-it C045-it C245-it
+Q10,it,parafrasi,False,bm25,1,0,it,0.61,C050-it C099-it C245-it C027-it C018-it
+Q10,it,parafrasi,False,ibrida,1,0,it,22.22,C027-it C245-it C018-it C099-it C012-it
+Q10,it,parafrasi,False,ibrida+istr,1,0,it,34.81,C027-it C018-it C245-it C099-it C045-it
+Q11,it,sigla,False,vettoriale,4,0,de en es it,31.68,C037-it C037-es C037-de C036-it C037-en
+Q11,it,sigla,False,istruzione,4,0,de en es it,30.82,C037-it C037-es C037-de C037-en C046-de
+Q11,it,sigla,False,bm25,3,0,de en it,0.38,C037-it C037-en C037-de C044-it C044-de
+Q11,it,sigla,False,ibrida,4,0,de en es it,22.52,C037-it C037-de C037-en C037-es C043-it
+Q11,it,sigla,False,ibrida+istr,4,0,de en es it,24.73,C037-it C037-en C037-de C037-es C043-it
+Q12,it,gemello,False,vettoriale,2,2,es it,23.53,C193-it C158-it C158-es C157-es C157-it
+Q12,it,gemello,False,istruzione,2,1,es it,33.82,C158-it C157-es C158-es C120-it C193-it
+Q12,it,gemello,False,bm25,1,0,it,0.74,C158-it C193-it C245-it C172-it C120-it
+Q12,it,gemello,False,ibrida,1,1,it,33.15,C193-it C158-it C157-it C120-it C120-es
+Q12,it,gemello,False,ibrida+istr,1,1,it,36.17,C158-it C193-it C120-it C157-es C120-es
+Q13,es,altra lingua,False,vettoriale,3,1,de en es,27.63,C052-es C052-de C070-it C051-es C052-en
+Q13,es,altra lingua,False,istruzione,4,1,de en es it,26.88,C052-es C051-es C052-de C052-it C052-en
+Q13,es,altra lingua,False,bm25,1,1,es,0.83,C052-es C051-es C147-es C118-es C138-es
+Q13,es,altra lingua,False,ibrida,2,1,de es,34.31,C052-es C051-es C052-de C070-it C147-es
+Q13,es,altra lingua,False,ibrida+istr,2,1,de es,34.04,C052-es C051-es C110-es C118-es C052-de
+Q14,es,altra lingua,False,vettoriale,1,0,es,31.17,C014-es C230-es C021-es C008-es C007-es
+Q14,es,altra lingua,False,istruzione,1,0,es,32.03,C230-es C007-es C008-es C012-es C021-es
+Q14,es,altra lingua,False,bm25,1,0,es,0.34,C230-es C014-es C032-es C021-es C012-es
+Q14,es,altra lingua,False,ibrida,1,0,es,30.58,C014-es C230-es C021-es C012-es C032-es
+Q14,es,altra lingua,False,ibrida+istr,1,0,es,36.69,C230-es C014-es C012-es C021-es C007-es
+Q15,es,altra lingua,False,vettoriale,1,0,es,34.1,C179-es C198-es C177-es C180-en C198-it
+Q15,es,altra lingua,False,istruzione,2,0,es it,23.66,C179-es C198-es C200-es C177-es C179-it
+Q15,es,altra lingua,False,bm25,1,0,es,0.45,C198-es C179-es C177-es C200-es C168-es
+Q15,es,altra lingua,False,ibrida,1,0,es,27.22,C179-es C198-es C177-es C200-es C190-es
+Q15,es,altra lingua,False,ibrida+istr,1,0,es,24.16,C179-es C198-es C200-es C177-es C178-es
+Q16,de,altra lingua,False,vettoriale,2,0,de es,22.12,C176-de C176-es C188-de C192-de C188-es
+Q16,de,altra lingua,False,istruzione,2,0,de es,21.9,C176-de C188-de C179-de C176-es C192-de
+Q16,de,altra lingua,False,bm25,1,0,de,0.58,C200-de C176-de C188-de C232-de C149-de
+Q16,de,altra lingua,False,ibrida,2,0,de es,22.11,C176-de C188-de C200-de C176-es C192-de
+Q16,de,altra lingua,False,ibrida+istr,1,0,de,23.81,C176-de C188-de C200-de C149-de C198-de
+Q17,de,altra lingua,False,vettoriale,3,1,de es it,19.24,C202-de C202-es C216-es C202-it C201-en
+Q17,de,altra lingua,False,istruzione,3,1,de en es,23.21,C202-de C202-es C202-en C201-de C216-de
+Q17,de,altra lingua,False,bm25,1,1,de,0.48,C201-de C202-de C013-de C161-de C078-de
+Q17,de,altra lingua,False,ibrida,2,1,de es,29.88,C202-de C201-de C202-es C216-es C013-de
+Q17,de,altra lingua,False,ibrida+istr,3,1,de en es,37.01,C202-de C201-de C167-de C202-es C202-en
+Q18,en,altra lingua,False,vettoriale,2,1,en es,29.5,C156-en C155-en C156-es C164-es C164-it
+Q18,en,altra lingua,False,istruzione,3,1,en es it,32.2,C156-en C155-en C156-es C156-it C164-it
+Q18,en,altra lingua,False,bm25,1,1,en,0.69,C156-en C164-en C155-en C179-en C163-en
+Q18,en,altra lingua,False,ibrida,1,1,en,30.39,C156-en C155-en C164-en C166-en C119-en
+Q18,en,altra lingua,False,ibrida+istr,1,1,en,34.47,C156-en C155-en C164-en C163-en C145-en
+Q19,en,altra lingua,False,vettoriale,1,1,en,29.24,C227-en C226-en C239-en C229-en C085-en
+Q19,en,altra lingua,False,istruzione,1,1,en,31.69,C227-en C226-en C085-en C239-en C229-en
+Q19,en,altra lingua,False,bm25,1,1,en,0.43,C227-en C226-en C230-en C085-en C239-en
+Q19,en,altra lingua,False,ibrida,1,1,en,28.77,C227-en C226-en C239-en C230-en C085-en
+Q19,en,altra lingua,False,ibrida+istr,1,1,en,38.49,C227-en C226-en C085-en C230-en C239-en
+Q20,en,sigla,False,vettoriale,4,0,de en es it,29.82,C036-en C036-es C036-it C036-de C038-en
+Q20,en,sigla,False,istruzione,4,0,de en es it,33.45,C036-en C036-es C036-de C036-it C037-de
+Q20,en,sigla,False,bm25,2,0,de en,0.51,C036-en C148-en C160-en C091-en C036-de
+Q20,en,sigla,False,ibrida,4,0,de en es it,31.63,C036-en C036-de C036-es C036-it C037-en
+Q20,en,sigla,False,ibrida+istr,4,0,de en es it,36.34,C036-en C036-de C036-es C036-it C037-en

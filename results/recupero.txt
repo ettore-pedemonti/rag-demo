@@ -1,0 +1,53 @@
+     lingua tipo               vettoriale  istruzione        bm25      ibrida ibrida+istr
+Q01* it     parafrasi                 3/4         4/4         1/4         4/4         3/4
+Q02* it     sinonimo assente          2/4         1/4         1/4         1/4         1/4
+Q03* de     altra lingua              4/4         4/4         1/4         4/4         3/4
+Q04* it     sigla                     4/4         4/4         4/4         4/4         4/4
+Q05  it     parafrasi                 3/4         3/4         1/4         1/4         1/4
+Q06  it     gemello                   4/4         4/4         1/4         2/4         1/4
+Q07  it     gemello                   2/4         2/4         1/4         1/4         1/4
+Q08  it     gemello                   2/4         3/4         1/4         2/4         2/4
+Q09  it     gemello                   3/4         4/4         1/4         2/4         2/4
+Q10  it     parafrasi                 3/4         2/4         1/4         1/4         1/4
+Q11  it     sigla                     4/4         4/4         3/4         4/4         4/4
+Q12  it     gemello                   2/4         2/4         1/4         1/4         1/4
+Q13  es     altra lingua              3/4         4/4         1/4         2/4         2/4
+Q14  es     altra lingua              1/4         1/4         1/4         1/4         1/4
+Q15  es     altra lingua              1/4         2/4         1/4         1/4         1/4
+Q16  de     altra lingua              2/4         2/4         1/4         2/4         1/4
+Q17  de     altra lingua              3/4         3/4         1/4         2/4         3/4
+Q18  en     altra lingua              2/4         3/4         1/4         1/4         1/4
+Q19  en     altra lingua              1/4         1/4         1/4         1/4         1/4
+Q20  en     sigla                     4/4         4/4         2/4         4/4         4/4
+
+recall@5 (media su tutte le domande; fra parentesi: solo le 16 nuove, * = già usate nel blocco 3)
+  vettoriale   0.662  (0.625)   annunci 'gemelli' nei primi 5: 14
+  istruzione   0.713  (0.688)   annunci 'gemelli' nei primi 5: 12
+  bm25         0.325  (0.297)   annunci 'gemelli' nei primi 5: 8
+  ibrida       0.512  (0.438)   annunci 'gemelli' nei primi 5: 11
+  ibrida+istr  0.475  (0.422)   annunci 'gemelli' nei primi 5: 13
+
+recall@5 per lingua della DOMANDA
+                  it     es     de     en
+  vettoriale    0.73   0.42   0.75   0.58
+  istruzione    0.75   0.58   0.75   0.67
+  bm25          0.36   0.25   0.25   0.33
+  ibrida        0.52   0.33   0.67   0.50
+  ibrida+istr   0.48   0.33   0.58   0.50
+
+Quota di domande in cui l'annuncio giusto in quella LINGUA è nei primi 5
+                  it     es     de     en
+  vettoriale    0.70   0.95   0.40   0.60
+  istruzione    0.80   0.90   0.50   0.65
+  bm25          0.55   0.20   0.30   0.25
+  ibrida        0.65   0.50   0.40   0.50
+  ibrida+istr   0.65   0.35   0.40   0.50
+
+Latenza del recupero a caldo (20 domande x 5 ripetizioni)
+  vettoriale   p50   29.30 ms   p95   41.35 ms
+  istruzione   p50   31.95 ms   p95   39.28 ms
+  bm25         p50    0.70 ms   p95    3.04 ms
+  ibrida       p50   31.62 ms   p95   39.10 ms
+  ibrida+istr  p50   34.83 ms   p95   42.55 ms
+
+Salvati: results/recupero.csv, results/recupero_tempi.csv

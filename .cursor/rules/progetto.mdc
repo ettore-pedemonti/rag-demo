@@ -1,0 +1,33 @@
+---
+description: Regole generali del progetto rag-demo
+alwaysApply: true
+---
+# Progetto rag-demo
+
+Demo di ricerca semantica (RAG) su annunci in 4 lingue (italiano, spagnolo,
+tedesco, inglese) con benchmark di latenza fra modelli locali e API.
+
+## Stack
+- Python 3.12, dipendenze gestite SOLO con `uv add` (mai `pip install`).
+- Ollama locale su http://localhost:11434, Qdrant locale su http://127.0.0.1:6333,
+  API Anthropic per il confronto.
+- Chiavi API solo nel file `.env`, lette con python-dotenv.
+  Mai scrivere chiavi nel codice, nei log o nell'output.
+
+## Codice
+- Un file per blocco nel pacchetto `src/rag_demo/`; ogni file fa una cosa sola.
+- Funzioni piccole, con type hints e docstring in italiano.
+- I commenti spiegano il perché, non il cosa.
+- Nessuna nuova dipendenza senza chiedermelo e spiegarmi perché serve.
+- Non modificare file che non c'entrano con la richiesta.
+
+## Verifica
+- Ogni modifica arriva con il comando esatto per provarla
+  (es. `uv run python -m rag_demo.dataset`) e con l'output atteso.
+- Le misure di tempo si fanno con `time.perf_counter()`; ogni risultato riporta
+  la configurazione (modello, quantizzazione, temperature, thinking sì/no).
+- Mai inventare numeri: i risultati arrivano solo dall'esecuzione degli script.
+
+## Collaborazione
+- Ogni scelta non ovvia arriva con il motivo e l'alternativa scartata, da riportare nel diario o nel messaggio di commit.
+- A fine blocco, aggiornare DIARIO_AI.md: cosa è stato chiesto all'AI, cosa è stato corretto, come è stato verificato.

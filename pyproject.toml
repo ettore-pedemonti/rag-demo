@@ -1,0 +1,22 @@
+[project]
+name = "rag-demo"
+version = "0.1.0"
+description = "Multilingual semantic search with RAG on synthetic listings, with recall and latency benchmarks (study project)"
+readme = "README.md"
+authors = [
+    { name = "Ettore Pedemonti", email = "91797276+ettore-pedemonti@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.16.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "ollama>=0.6.4",
+    "python-dotenv>=1.2.4",
+    "qdrant-client>=1.20.0",
+    "rank-bm25>=0.2.2",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"

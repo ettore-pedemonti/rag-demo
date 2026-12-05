@@ -1,0 +1,87 @@
+1 Q01 qwen   primo   1004 ms  totale   4771 ms    35.0 token/s  lingua it ✓  citazioni valide 4/4
+1 Q01 claude primo    396 ms  totale   1327 ms   228.8 token/s  lingua it ✓  citazioni valide 4/4
+1 Q02 qwen   primo   1111 ms  totale   3222 ms    32.7 token/s  lingua it ✓  citazioni valide 1/1
+1 Q02 claude primo    398 ms  totale   1290 ms   213.0 token/s  lingua it ✓  citazioni valide 2/2
+1 Q03 qwen   primo   1048 ms  totale   4482 ms    38.1 token/s  lingua en ✗  citazioni valide 2/2
+1 Q03 claude primo    811 ms  totale   1596 ms   388.1 token/s  lingua de ✓  citazioni valide 4/4
+1 Q04 qwen   primo   1112 ms  totale   4091 ms    39.6 token/s  lingua it ✓  citazioni valide 4/4
+1 Q04 claude primo    652 ms  totale   1684 ms   249.1 token/s  lingua it ✓  citazioni valide 6/6
+1 Q05 qwen   primo   1093 ms  totale   4761 ms    33.8 token/s  lingua it ✓  citazioni valide 3/3
+1 Q05 claude primo    630 ms  totale   1565 ms   251.4 token/s  lingua it ✓  citazioni valide 5/5
+1 Q06 qwen   primo   1064 ms  totale   4774 ms    38.5 token/s  lingua it ✓  citazioni valide 4/4
+1 Q06 claude primo    540 ms  totale   1692 ms   233.5 token/s  lingua it ✓  citazioni valide 6/6
+1 Q07 qwen   primo   1060 ms  totale   4262 ms    38.4 token/s  lingua it ✓  citazioni valide 2/2
+1 Q07 claude primo    809 ms  totale   1424 ms   411.5 token/s  lingua it ✓  citazioni valide 2/2
+1 Q08 qwen   primo   1055 ms  totale   3676 ms    37.4 token/s  lingua it ✓  citazioni valide 3/3
+1 Q08 claude primo    567 ms  totale   1434 ms   264.2 token/s  lingua en ✗  citazioni valide 3/3
+1 Q09 qwen   primo   1086 ms  totale   5176 ms    31.3 token/s  lingua it ✓  citazioni valide 5/5
+1 Q09 claude primo    706 ms  totale   2243 ms   162.0 token/s  lingua it ✓  citazioni valide 4/4
+1 Q10 qwen   primo   1058 ms  totale   4025 ms    30.0 token/s  lingua it ✓  citazioni valide 1/1
+1 Q10 claude primo    540 ms  totale   1518 ms   212.7 token/s  lingua it ✓  citazioni valide 1/1
+1 Q11 qwen   primo   1112 ms  totale   4460 ms    32.6 token/s  lingua it ✓  citazioni valide 4/4
+1 Q11 claude primo    754 ms  totale   1488 ms   328.0 token/s  lingua it ✓  citazioni valide 6/6
+1 Q12 qwen   primo   1092 ms  totale   4417 ms    29.2 token/s  lingua it ✓  citazioni valide 2/2
+1 Q12 claude primo    556 ms  totale   1827 ms   206.9 token/s  lingua it ✓  citazioni valide 6/6
+1 Q13 qwen   primo   1072 ms  totale   6423 ms    29.9 token/s  lingua es ✓  citazioni valide 4/4
+1 Q13 claude primo    896 ms  totale   1745 ms   266.2 token/s  lingua es ✓  citazioni valide 4/4
+1 Q14 qwen   primo   1123 ms  totale   4212 ms    28.8 token/s  lingua es ✓  citazioni valide 1/1
+1 Q14 claude primo    460 ms  totale   1253 ms   218.3 token/s  lingua it ✗  citazioni valide 1/1
+1 Q15 qwen   primo   1110 ms  totale   4757 ms    34.3 token/s  lingua es ✓  citazioni valide 3/3
+1 Q15 claude primo    721 ms  totale   1695 ms   240.1 token/s  lingua es ✓  citazioni valide 2/2
+1 Q16 qwen   primo   1091 ms  totale   4720 ms    36.1 token/s  lingua en ✗  citazioni valide 5/5
+1 Q16 claude primo    517 ms  totale   1397 ms   256.8 token/s  lingua de ✓  citazioni valide 3/3
+1 Q17 qwen   primo   1118 ms  totale   4926 ms    28.6 token/s  lingua de ✓  citazioni valide 4/4
+1 Q17 claude primo    410 ms  totale   1556 ms   242.6 token/s  lingua de ✓  citazioni valide 4/4
+1 Q18 qwen   primo   1062 ms  totale   4548 ms    32.4 token/s  lingua en ✓  citazioni valide 4/4
+1 Q18 claude primo    628 ms  totale   1514 ms   244.9 token/s  lingua en ✓  citazioni valide 3/3
+1 Q19 qwen   primo   1103 ms  totale   3390 ms    36.3 token/s  lingua en ✓  citazioni valide 0/0
+1 Q19 claude primo    604 ms  totale   1277 ms   260.1 token/s  lingua en ✓  citazioni valide 4/4
+1 Q20 qwen   primo   1087 ms  totale   3695 ms    38.0 token/s  lingua en ✓  citazioni valide 5/5
+1 Q20 claude primo    416 ms  totale   1201 ms   248.4 token/s  lingua en ✓  citazioni valide 5/5
+2 Q01 qwen   primo    185 ms  totale   3750 ms    37.0 token/s  lingua it ✓  citazioni valide 4/4
+2 Q01 claude primo    458 ms  totale   1537 ms   240.0 token/s  lingua it ✓  citazioni valide 4/4
+2 Q02 qwen   primo   1065 ms  totale   3067 ms    34.5 token/s  lingua it ✓  citazioni valide 1/1
+2 Q02 claude primo    876 ms  totale   1213 ms   523.2 token/s  lingua it ✓  citazioni valide 2/2
+2 Q03 qwen   primo    190 ms  totale   3003 ms    37.3 token/s  lingua en ✗  citazioni valide 2/2
+2 Q03 claude primo    640 ms  totale   1988 ms   266.4 token/s  lingua de ✓  citazioni valide 4/4
+2 Q04 qwen   primo    183 ms  totale   3291 ms    36.7 token/s  lingua it ✓  citazioni valide 4/4
+2 Q04 claude primo    354 ms  totale   1459 ms   234.4 token/s  lingua it ✓  citazioni valide 7/7
+2 Q05 qwen   primo    194 ms  totale   4115 ms    31.6 token/s  lingua it ✓  citazioni valide 3/3
+2 Q05 claude primo    381 ms  totale   1576 ms   222.5 token/s  lingua it ✓  citazioni valide 4/4
+2 Q06 qwen   primo    115 ms  totale   4867 ms    27.4 token/s  lingua it ✓  citazioni valide 4/4
+2 Q06 claude primo    413 ms  totale   1636 ms   221.6 token/s  lingua it ✓  citazioni valide 7/7
+2 Q07 qwen   primo    181 ms  totale   3723 ms    29.1 token/s  lingua it ✓  citazioni valide 2/2
+2 Q07 claude primo    395 ms  totale   1196 ms   243.4 token/s  lingua it ✓  citazioni valide 2/2
+2 Q08 qwen   primo    181 ms  totale   3242 ms    33.3 token/s  lingua it ✓  citazioni valide 3/3
+2 Q08 claude primo    363 ms  totale   1424 ms   201.6 token/s  lingua en ✗  citazioni valide 5/5
+2 Q09 qwen   primo    203 ms  totale   5016 ms    26.6 token/s  lingua it ✓  citazioni valide 5/5
+2 Q09 claude primo    414 ms  totale   1619 ms   245.6 token/s  lingua it ✓  citazioni valide 4/4
+2 Q10 qwen   primo   1103 ms  totale   4227 ms    28.5 token/s  lingua it ✓  citazioni valide 1/1
+2 Q10 claude primo    461 ms  totale   1348 ms   217.6 token/s  lingua it ✓  citazioni valide 2/2
+2 Q11 qwen   primo    218 ms  totale   3588 ms    32.1 token/s  lingua it ✓  citazioni valide 4/4
+2 Q11 claude primo    414 ms  totale   1323 ms   261.8 token/s  lingua it ✓  citazioni valide 6/6
+2 Q12 qwen   primo    179 ms  totale   2792 ms    36.7 token/s  lingua it ✓  citazioni valide 2/2
+2 Q12 claude primo    711 ms  totale   1697 ms   269.9 token/s  lingua it ✓  citazioni valide 5/5
+2 Q13 qwen   primo    180 ms  totale   5930 ms    30.1 token/s  lingua es ✓  citazioni valide 4/4
+2 Q13 claude primo   1391 ms  totale   2295 ms   292.0 token/s  lingua es ✓  citazioni valide 4/4
+2 Q14 qwen   primo    219 ms  totale   3315 ms    28.7 token/s  lingua es ✓  citazioni valide 1/1
+2 Q14 claude primo    382 ms  totale   1227 ms   198.9 token/s  lingua it ✗  citazioni valide 1/1
+2 Q15 qwen   primo    163 ms  totale   4169 ms    28.5 token/s  lingua es ✓  citazioni valide 3/3
+2 Q15 claude primo    454 ms  totale   1475 ms   215.4 token/s  lingua es ✓  citazioni valide 2/2
+2 Q16 qwen   primo    158 ms  totale   3656 ms    30.0 token/s  lingua en ✗  citazioni valide 2/2
+2 Q16 claude primo    665 ms  totale   1555 ms   343.7 token/s  lingua de ✓  citazioni valide 3/3
+2 Q17 qwen   primo    141 ms  totale   4151 ms    31.2 token/s  lingua de ✓  citazioni valide 5/5
+2 Q17 claude primo    476 ms  totale   1768 ms   253.8 token/s  lingua de ✓  citazioni valide 5/5
+2 Q18 qwen   primo    182 ms  totale   3760 ms    33.5 token/s  lingua en ✓  citazioni valide 4/4
+2 Q18 claude primo    660 ms  totale   2914 ms    90.5 token/s  lingua en ✓  citazioni valide 4/4
+2 Q19 qwen   primo    179 ms  totale   2970 ms    29.8 token/s  lingua en ✓  citazioni valide 0/0
+2 Q19 claude primo    413 ms  totale   1357 ms   159.0 token/s  lingua en ✓  citazioni valide 2/2
+2 Q20 qwen   primo    188 ms  totale   2902 ms    38.7 token/s  lingua en ✓  citazioni valide 5/5
+2 Q20 claude primo    451 ms  totale   3143 ms    89.5 token/s  lingua en ✓  citazioni valide 4/4
+
+Riepilogo (20 domande x 2 passaggi per modello, a caldo)
+              primo token p50/p95     totale p50/p95  token/s p50  token in  token out  lingua ok  citazioni valide
+  qwen          1051 /   1113 ms    4133 /   5213 ms         32.7       788        112     36/40         120/120
+  claude         528 /    877 ms    1528 /   2326 ms        243.0      1198        238     36/40         152/152
+
+Salvato: results/generazione.csv (con il testo delle risposte)

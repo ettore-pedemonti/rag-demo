@@ -1,0 +1,1752 @@
+[
+  {
+    "id": "C001",
+    "categoria": "Elettronica",
+    "descrizione": "smartphone usato funzionante",
+    "prezzo_min": 90,
+    "prezzo_max": 240
+  },
+  {
+    "id": "C002",
+    "categoria": "Elettronica",
+    "descrizione": "smartphone con display incrinato",
+    "prezzo_min": 20,
+    "prezzo_max": 95
+  },
+  {
+    "id": "C003",
+    "categoria": "Elettronica",
+    "descrizione": "tablet da dieci pollici",
+    "prezzo_min": 65,
+    "prezzo_max": 220
+  },
+  {
+    "id": "C004",
+    "categoria": "Elettronica",
+    "descrizione": "tablet compatto da lettura",
+    "prezzo_min": 30,
+    "prezzo_max": 120
+  },
+  {
+    "id": "C005",
+    "categoria": "Elettronica",
+    "descrizione": "televisore led da 32 pollici",
+    "prezzo_min": 45,
+    "prezzo_max": 150
+  },
+  {
+    "id": "C006",
+    "categoria": "Elettronica",
+    "descrizione": "televisore led da 55 pollici",
+    "prezzo_min": 160,
+    "prezzo_max": 420
+  },
+  {
+    "id": "C007",
+    "categoria": "Elettronica",
+    "descrizione": "cuffie senza filo a padiglione",
+    "prezzo_min": 15,
+    "prezzo_max": 70
+  },
+  {
+    "id": "C008",
+    "categoria": "Elettronica",
+    "descrizione": "auricolari senza filo intrauricolari",
+    "prezzo_min": 10,
+    "prezzo_max": 50
+  },
+  {
+    "id": "C009",
+    "categoria": "Elettronica",
+    "descrizione": "fotocamera reflex digitale usata",
+    "prezzo_min": 150,
+    "prezzo_max": 500
+  },
+  {
+    "id": "C010",
+    "categoria": "Elettronica",
+    "descrizione": "fotocamera mirrorless compatta usata",
+    "prezzo_min": 200,
+    "prezzo_max": 650
+  },
+  {
+    "id": "C011",
+    "categoria": "Elettronica",
+    "descrizione": "barra audio per televisore",
+    "prezzo_min": 25,
+    "prezzo_max": 120
+  },
+  {
+    "id": "C012",
+    "categoria": "Elettronica",
+    "descrizione": "cassa portatile senza filo",
+    "prezzo_min": 12,
+    "prezzo_max": 55
+  },
+  {
+    "id": "C013",
+    "categoria": "Elettronica",
+    "descrizione": "console per videogiochi usata",
+    "prezzo_min": 90,
+    "prezzo_max": 280
+  },
+  {
+    "id": "C014",
+    "categoria": "Elettronica",
+    "descrizione": "telecomando senza filo per console",
+    "prezzo_min": 12,
+    "prezzo_max": 45
+  },
+  {
+    "id": "C015",
+    "categoria": "Elettronica",
+    "descrizione": "orologio connesso sportivo usato",
+    "prezzo_min": 25,
+    "prezzo_max": 120
+  },
+  {
+    "id": "C016",
+    "categoria": "Elettronica",
+    "descrizione": "videocamera sportiva impermeabile usata",
+    "prezzo_min": 35,
+    "prezzo_max": 150
+  },
+  {
+    "id": "C017",
+    "categoria": "Elettronica",
+    "descrizione": "drone quadricottero con telecamera",
+    "prezzo_min": 80,
+    "prezzo_max": 320
+  },
+  {
+    "id": "C018",
+    "categoria": "Elettronica",
+    "descrizione": "proiettore portatile da salotto",
+    "prezzo_min": 70,
+    "prezzo_max": 250
+  },
+  {
+    "id": "C019",
+    "categoria": "Elettronica",
+    "descrizione": "decoder per digitale terrestre",
+    "prezzo_min": 10,
+    "prezzo_max": 35
+  },
+  {
+    "id": "C020",
+    "categoria": "Elettronica",
+    "descrizione": "radio analogica vintage funzionante",
+    "prezzo_min": 15,
+    "prezzo_max": 80
+  },
+  {
+    "id": "C021",
+    "categoria": "Elettronica",
+    "descrizione": "caricatore a induzione da scrivania",
+    "prezzo_min": 8,
+    "prezzo_max": 25
+  },
+  {
+    "id": "C022",
+    "categoria": "Elettronica",
+    "descrizione": "batteria esterna ad alta capacità",
+    "prezzo_min": 10,
+    "prezzo_max": 35
+  },
+  {
+    "id": "C023",
+    "categoria": "Elettronica",
+    "descrizione": "navigatore satellitare da auto",
+    "prezzo_min": 20,
+    "prezzo_max": 70
+  },
+  {
+    "id": "C024",
+    "categoria": "Elettronica",
+    "descrizione": "stampante fotografica portatile",
+    "prezzo_min": 20,
+    "prezzo_max": 80
+  },
+  {
+    "id": "C025",
+    "categoria": "Elettronica",
+    "descrizione": "lettore di libri digitali",
+    "prezzo_min": 18,
+    "prezzo_max": 65
+  },
+  {
+    "id": "C026",
+    "categoria": "Informatica",
+    "descrizione": "portatile da ufficio usato",
+    "prezzo_min": 150,
+    "prezzo_max": 400
+  },
+  {
+    "id": "C027",
+    "categoria": "Informatica",
+    "descrizione": "portatile per videogiochi usato",
+    "prezzo_min": 350,
+    "prezzo_max": 900
+  },
+  {
+    "id": "C028",
+    "categoria": "Informatica",
+    "descrizione": "monitor da 24 pollici",
+    "prezzo_min": 40,
+    "prezzo_max": 130
+  },
+  {
+    "id": "C029",
+    "categoria": "Informatica",
+    "descrizione": "monitor curvo da 27 pollici",
+    "prezzo_min": 85,
+    "prezzo_max": 240
+  },
+  {
+    "id": "C030",
+    "categoria": "Informatica",
+    "descrizione": "tastiera meccanica retroilluminata",
+    "prezzo_min": 22,
+    "prezzo_max": 90
+  },
+  {
+    "id": "C031",
+    "categoria": "Informatica",
+    "descrizione": "tastiera compatta senza filo",
+    "prezzo_min": 10,
+    "prezzo_max": 38
+  },
+  {
+    "id": "C032",
+    "categoria": "Informatica",
+    "descrizione": "mouse ottico con filo",
+    "prezzo_min": 5,
+    "prezzo_max": 20
+  },
+  {
+    "id": "C033",
+    "categoria": "Informatica",
+    "descrizione": "mouse verticale ergonomico",
+    "prezzo_min": 15,
+    "prezzo_max": 48
+  },
+  {
+    "id": "C034",
+    "categoria": "Informatica",
+    "descrizione": "stampante laser bianco e nero",
+    "prezzo_min": 45,
+    "prezzo_max": 150
+  },
+  {
+    "id": "C035",
+    "categoria": "Informatica",
+    "descrizione": "stampante a getto di inchiostro",
+    "prezzo_min": 25,
+    "prezzo_max": 85
+  },
+  {
+    "id": "C036",
+    "categoria": "Informatica",
+    "descrizione": "disco esterno da un terabyte",
+    "prezzo_min": 30,
+    "prezzo_max": 80
+  },
+  {
+    "id": "C037",
+    "categoria": "Informatica",
+    "descrizione": "chiavetta usb da 64 gigabyte",
+    "prezzo_min": 6,
+    "prezzo_max": 18
+  },
+  {
+    "id": "C038",
+    "categoria": "Informatica",
+    "descrizione": "computer fisso usato completo",
+    "prezzo_min": 120,
+    "prezzo_max": 400
+  },
+  {
+    "id": "C039",
+    "categoria": "Informatica",
+    "descrizione": "computer tutto in uno usato",
+    "prezzo_min": 160,
+    "prezzo_max": 450
+  },
+  {
+    "id": "C040",
+    "categoria": "Informatica",
+    "descrizione": "tablet convertibile con tastiera",
+    "prezzo_min": 80,
+    "prezzo_max": 280
+  },
+  {
+    "id": "C041",
+    "categoria": "Informatica",
+    "descrizione": "router a doppia banda usato",
+    "prezzo_min": 15,
+    "prezzo_max": 50
+  },
+  {
+    "id": "C042",
+    "categoria": "Informatica",
+    "descrizione": "switch di rete gigabit usato",
+    "prezzo_min": 10,
+    "prezzo_max": 35
+  },
+  {
+    "id": "C043",
+    "categoria": "Informatica",
+    "descrizione": "webcam per computer fisso",
+    "prezzo_min": 12,
+    "prezzo_max": 45
+  },
+  {
+    "id": "C044",
+    "categoria": "Informatica",
+    "descrizione": "microfono a condensatore usb",
+    "prezzo_min": 20,
+    "prezzo_max": 80
+  },
+  {
+    "id": "C045",
+    "categoria": "Informatica",
+    "descrizione": "cuffie con microfono per pc",
+    "prezzo_min": 15,
+    "prezzo_max": 55
+  },
+  {
+    "id": "C046",
+    "categoria": "Informatica",
+    "descrizione": "gruppo di continuità per pc",
+    "prezzo_min": 30,
+    "prezzo_max": 100
+  },
+  {
+    "id": "C047",
+    "categoria": "Informatica",
+    "descrizione": "base di aggancio per portatile",
+    "prezzo_min": 20,
+    "prezzo_max": 70
+  },
+  {
+    "id": "C048",
+    "categoria": "Informatica",
+    "descrizione": "scanner documentale da tavolo",
+    "prezzo_min": 25,
+    "prezzo_max": 90
+  },
+  {
+    "id": "C049",
+    "categoria": "Informatica",
+    "descrizione": "scheda grafica usata dedicata",
+    "prezzo_min": 80,
+    "prezzo_max": 350
+  },
+  {
+    "id": "C050",
+    "categoria": "Informatica",
+    "descrizione": "memoria ram per portatile",
+    "prezzo_min": 15,
+    "prezzo_max": 60
+  },
+  {
+    "id": "C051",
+    "categoria": "Casa e arredamento",
+    "descrizione": "divano tre posti in tessuto",
+    "prezzo_min": 80,
+    "prezzo_max": 350
+  },
+  {
+    "id": "C052",
+    "categoria": "Casa e arredamento",
+    "descrizione": "divano due posti in pelle",
+    "prezzo_min": 100,
+    "prezzo_max": 400
+  },
+  {
+    "id": "C053",
+    "categoria": "Casa e arredamento",
+    "descrizione": "tavolo da pranzo allungabile",
+    "prezzo_min": 50,
+    "prezzo_max": 240
+  },
+  {
+    "id": "C054",
+    "categoria": "Casa e arredamento",
+    "descrizione": "tavolo rotondo da cucina",
+    "prezzo_min": 30,
+    "prezzo_max": 140
+  },
+  {
+    "id": "C055",
+    "categoria": "Casa e arredamento",
+    "descrizione": "sedia da ufficio ergonomica",
+    "prezzo_min": 25,
+    "prezzo_max": 110
+  },
+  {
+    "id": "C056",
+    "categoria": "Casa e arredamento",
+    "descrizione": "sedia in legno impagliata",
+    "prezzo_min": 15,
+    "prezzo_max": 50
+  },
+  {
+    "id": "C057",
+    "categoria": "Casa e arredamento",
+    "descrizione": "letto matrimoniale con rete",
+    "prezzo_min": 70,
+    "prezzo_max": 280
+  },
+  {
+    "id": "C058",
+    "categoria": "Casa e arredamento",
+    "descrizione": "letto singolo in legno",
+    "prezzo_min": 40,
+    "prezzo_max": 150
+  },
+  {
+    "id": "C059",
+    "categoria": "Casa e arredamento",
+    "descrizione": "armadio due ante scorrevoli",
+    "prezzo_min": 60,
+    "prezzo_max": 260
+  },
+  {
+    "id": "C060",
+    "categoria": "Casa e arredamento",
+    "descrizione": "armadio stretto con un'anta",
+    "prezzo_min": 35,
+    "prezzo_max": 120
+  },
+  {
+    "id": "C061",
+    "categoria": "Casa e arredamento",
+    "descrizione": "lampada da terra moderna",
+    "prezzo_min": 15,
+    "prezzo_max": 70
+  },
+  {
+    "id": "C062",
+    "categoria": "Casa e arredamento",
+    "descrizione": "lampada da comodino in ceramica",
+    "prezzo_min": 8,
+    "prezzo_max": 30
+  },
+  {
+    "id": "C063",
+    "categoria": "Casa e arredamento",
+    "descrizione": "libreria a parete bianca",
+    "prezzo_min": 20,
+    "prezzo_max": 100
+  },
+  {
+    "id": "C064",
+    "categoria": "Casa e arredamento",
+    "descrizione": "credenza bassa per soggiorno",
+    "prezzo_min": 40,
+    "prezzo_max": 180
+  },
+  {
+    "id": "C065",
+    "categoria": "Casa e arredamento",
+    "descrizione": "specchio grande da parete",
+    "prezzo_min": 12,
+    "prezzo_max": 60
+  },
+  {
+    "id": "C066",
+    "categoria": "Casa e arredamento",
+    "descrizione": "tappeto orientale piccolo usato",
+    "prezzo_min": 30,
+    "prezzo_max": 150
+  },
+  {
+    "id": "C067",
+    "categoria": "Casa e arredamento",
+    "descrizione": "tenda oscurante per camera",
+    "prezzo_min": 10,
+    "prezzo_max": 35
+  },
+  {
+    "id": "C068",
+    "categoria": "Casa e arredamento",
+    "descrizione": "comodino con un cassetto",
+    "prezzo_min": 15,
+    "prezzo_max": 55
+  },
+  {
+    "id": "C069",
+    "categoria": "Casa e arredamento",
+    "descrizione": "cassettiera bianca cinque cassetti",
+    "prezzo_min": 25,
+    "prezzo_max": 100
+  },
+  {
+    "id": "C070",
+    "categoria": "Casa e arredamento",
+    "descrizione": "poltrona relax reclinabile",
+    "prezzo_min": 50,
+    "prezzo_max": 200
+  },
+  {
+    "id": "C071",
+    "categoria": "Casa e arredamento",
+    "descrizione": "pouf contenitore in tessuto",
+    "prezzo_min": 10,
+    "prezzo_max": 35
+  },
+  {
+    "id": "C072",
+    "categoria": "Casa e arredamento",
+    "descrizione": "mensola a muro in legno",
+    "prezzo_min": 8,
+    "prezzo_max": 25
+  },
+  {
+    "id": "C073",
+    "categoria": "Casa e arredamento",
+    "descrizione": "portaombrelli in metallo",
+    "prezzo_min": 8,
+    "prezzo_max": 22
+  },
+  {
+    "id": "C074",
+    "categoria": "Casa e arredamento",
+    "descrizione": "appendiabiti da terra in legno",
+    "prezzo_min": 15,
+    "prezzo_max": 45
+  },
+  {
+    "id": "C075",
+    "categoria": "Casa e arredamento",
+    "descrizione": "quadro decorativo per soggiorno",
+    "prezzo_min": 10,
+    "prezzo_max": 50
+  },
+  {
+    "id": "C076",
+    "categoria": "Elettrodomestici",
+    "descrizione": "frigorifero combinato due porte",
+    "prezzo_min": 80,
+    "prezzo_max": 280
+  },
+  {
+    "id": "C077",
+    "categoria": "Elettrodomestici",
+    "descrizione": "frigorifero piccolo da tavolo",
+    "prezzo_min": 25,
+    "prezzo_max": 90
+  },
+  {
+    "id": "C078",
+    "categoria": "Elettrodomestici",
+    "descrizione": "lavatrice carica frontale usata",
+    "prezzo_min": 70,
+    "prezzo_max": 240
+  },
+  {
+    "id": "C079",
+    "categoria": "Elettrodomestici",
+    "descrizione": "lavatrice stretta da incasso",
+    "prezzo_min": 85,
+    "prezzo_max": 260
+  },
+  {
+    "id": "C080",
+    "categoria": "Elettrodomestici",
+    "descrizione": "lavastoviglie a libera installazione",
+    "prezzo_min": 60,
+    "prezzo_max": 220
+  },
+  {
+    "id": "C081",
+    "categoria": "Elettrodomestici",
+    "descrizione": "lavastoviglie compatta da tavolo",
+    "prezzo_min": 35,
+    "prezzo_max": 130
+  },
+  {
+    "id": "C082",
+    "categoria": "Elettrodomestici",
+    "descrizione": "forno elettrico da incasso",
+    "prezzo_min": 50,
+    "prezzo_max": 180
+  },
+  {
+    "id": "C083",
+    "categoria": "Elettrodomestici",
+    "descrizione": "forno a microonde con grill",
+    "prezzo_min": 20,
+    "prezzo_max": 70
+  },
+  {
+    "id": "C084",
+    "categoria": "Elettrodomestici",
+    "descrizione": "aspirapolvere a traino classico",
+    "prezzo_min": 18,
+    "prezzo_max": 70
+  },
+  {
+    "id": "C085",
+    "categoria": "Elettrodomestici",
+    "descrizione": "aspirapolvere robot senza filo",
+    "prezzo_min": 50,
+    "prezzo_max": 180
+  },
+  {
+    "id": "C086",
+    "categoria": "Elettrodomestici",
+    "descrizione": "condizionatore portatile usato",
+    "prezzo_min": 80,
+    "prezzo_max": 250
+  },
+  {
+    "id": "C087",
+    "categoria": "Elettrodomestici",
+    "descrizione": "ventilatore a piantana silenzioso",
+    "prezzo_min": 12,
+    "prezzo_max": 45
+  },
+  {
+    "id": "C088",
+    "categoria": "Elettrodomestici",
+    "descrizione": "asciugatrice a pompa di calore",
+    "prezzo_min": 100,
+    "prezzo_max": 300
+  },
+  {
+    "id": "C089",
+    "categoria": "Elettrodomestici",
+    "descrizione": "congelatore a pozzetto orizzontale",
+    "prezzo_min": 50,
+    "prezzo_max": 170
+  },
+  {
+    "id": "C090",
+    "categoria": "Elettrodomestici",
+    "descrizione": "piano cottura a induzione",
+    "prezzo_min": 40,
+    "prezzo_max": 150
+  },
+  {
+    "id": "C091",
+    "categoria": "Elettrodomestici",
+    "descrizione": "cappa aspirante per cucina",
+    "prezzo_min": 20,
+    "prezzo_max": 90
+  },
+  {
+    "id": "C092",
+    "categoria": "Elettrodomestici",
+    "descrizione": "macchina caffè a cialde",
+    "prezzo_min": 15,
+    "prezzo_max": 55
+  },
+  {
+    "id": "C093",
+    "categoria": "Elettrodomestici",
+    "descrizione": "macchina caffè automatica usata",
+    "prezzo_min": 40,
+    "prezzo_max": 170
+  },
+  {
+    "id": "C094",
+    "categoria": "Elettrodomestici",
+    "descrizione": "tostapane a due fette",
+    "prezzo_min": 8,
+    "prezzo_max": 22
+  },
+  {
+    "id": "C095",
+    "categoria": "Elettrodomestici",
+    "descrizione": "bollitore elettrico in acciaio",
+    "prezzo_min": 8,
+    "prezzo_max": 25
+  },
+  {
+    "id": "C096",
+    "categoria": "Elettrodomestici",
+    "descrizione": "ferro da stiro con caldaia",
+    "prezzo_min": 18,
+    "prezzo_max": 65
+  },
+  {
+    "id": "C097",
+    "categoria": "Elettrodomestici",
+    "descrizione": "robot da cucina multifunzione",
+    "prezzo_min": 30,
+    "prezzo_max": 120
+  },
+  {
+    "id": "C098",
+    "categoria": "Elettrodomestici",
+    "descrizione": "frullatore a immersione usato",
+    "prezzo_min": 8,
+    "prezzo_max": 25
+  },
+  {
+    "id": "C099",
+    "categoria": "Elettrodomestici",
+    "descrizione": "deumidificatore portatile per casa",
+    "prezzo_min": 30,
+    "prezzo_max": 100
+  },
+  {
+    "id": "C100",
+    "categoria": "Elettrodomestici",
+    "descrizione": "stufa elettrica a basso consumo",
+    "prezzo_min": 15,
+    "prezzo_max": 50
+  },
+  {
+    "id": "C101",
+    "categoria": "Sport e bici",
+    "descrizione": "bici da corsa in carbonio",
+    "prezzo_min": 350,
+    "prezzo_max": 1100
+  },
+  {
+    "id": "C102",
+    "categoria": "Sport e bici",
+    "descrizione": "mountain bike in alluminio",
+    "prezzo_min": 80,
+    "prezzo_max": 350
+  },
+  {
+    "id": "C103",
+    "categoria": "Sport e bici",
+    "descrizione": "bici elettrica da città",
+    "prezzo_min": 400,
+    "prezzo_max": 1200
+  },
+  {
+    "id": "C104",
+    "categoria": "Sport e bici",
+    "descrizione": "bici pieghevole per pendolari",
+    "prezzo_min": 80,
+    "prezzo_max": 280
+  },
+  {
+    "id": "C105",
+    "categoria": "Sport e bici",
+    "descrizione": "tapis roulant elettrico pieghevole",
+    "prezzo_min": 80,
+    "prezzo_max": 300
+  },
+  {
+    "id": "C106",
+    "categoria": "Sport e bici",
+    "descrizione": "cyclette magnetica da camera",
+    "prezzo_min": 40,
+    "prezzo_max": 150
+  },
+  {
+    "id": "C107",
+    "categoria": "Sport e bici",
+    "descrizione": "sci da discesa usati",
+    "prezzo_min": 40,
+    "prezzo_max": 180
+  },
+  {
+    "id": "C108",
+    "categoria": "Sport e bici",
+    "descrizione": "snowboard con attacchi usati",
+    "prezzo_min": 50,
+    "prezzo_max": 200
+  },
+  {
+    "id": "C109",
+    "categoria": "Sport e bici",
+    "descrizione": "kayak rigido da mare",
+    "prezzo_min": 150,
+    "prezzo_max": 480
+  },
+  {
+    "id": "C110",
+    "categoria": "Sport e bici",
+    "descrizione": "canoa gonfiabile due posti",
+    "prezzo_min": 40,
+    "prezzo_max": 140
+  },
+  {
+    "id": "C111",
+    "categoria": "Sport e bici",
+    "descrizione": "racchetta da tennis usata",
+    "prezzo_min": 15,
+    "prezzo_max": 70
+  },
+  {
+    "id": "C112",
+    "categoria": "Sport e bici",
+    "descrizione": "racchetta da padel usata",
+    "prezzo_min": 20,
+    "prezzo_max": 85
+  },
+  {
+    "id": "C113",
+    "categoria": "Sport e bici",
+    "descrizione": "monopattino elettrico usato",
+    "prezzo_min": 80,
+    "prezzo_max": 300
+  },
+  {
+    "id": "C114",
+    "categoria": "Sport e bici",
+    "descrizione": "skateboard completo per strada",
+    "prezzo_min": 15,
+    "prezzo_max": 60
+  },
+  {
+    "id": "C115",
+    "categoria": "Sport e bici",
+    "descrizione": "set manubri regolabili da palestra",
+    "prezzo_min": 25,
+    "prezzo_max": 100
+  },
+  {
+    "id": "C116",
+    "categoria": "Sport e bici",
+    "descrizione": "panca piana regolabile usata",
+    "prezzo_min": 30,
+    "prezzo_max": 130
+  },
+  {
+    "id": "C117",
+    "categoria": "Sport e bici",
+    "descrizione": "sacco da boxe con supporto",
+    "prezzo_min": 25,
+    "prezzo_max": 90
+  },
+  {
+    "id": "C118",
+    "categoria": "Sport e bici",
+    "descrizione": "tenda da campeggio due posti",
+    "prezzo_min": 25,
+    "prezzo_max": 100
+  },
+  {
+    "id": "C119",
+    "categoria": "Sport e bici",
+    "descrizione": "sacco a pelo invernale",
+    "prezzo_min": 12,
+    "prezzo_max": 50
+  },
+  {
+    "id": "C120",
+    "categoria": "Sport e bici",
+    "descrizione": "casco da bici ventilato",
+    "prezzo_min": 10,
+    "prezzo_max": 40
+  },
+  {
+    "id": "C121",
+    "categoria": "Sport e bici",
+    "descrizione": "rulli per allenamento bici",
+    "prezzo_min": 40,
+    "prezzo_max": 140
+  },
+  {
+    "id": "C122",
+    "categoria": "Sport e bici",
+    "descrizione": "tavola da surf usata",
+    "prezzo_min": 70,
+    "prezzo_max": 250
+  },
+  {
+    "id": "C123",
+    "categoria": "Sport e bici",
+    "descrizione": "muta da sub in neoprene",
+    "prezzo_min": 30,
+    "prezzo_max": 110
+  },
+  {
+    "id": "C124",
+    "categoria": "Sport e bici",
+    "descrizione": "pallone da calcio taglia cinque",
+    "prezzo_min": 8,
+    "prezzo_max": 22
+  },
+  {
+    "id": "C125",
+    "categoria": "Sport e bici",
+    "descrizione": "rete da tennis da tavolo",
+    "prezzo_min": 15,
+    "prezzo_max": 45
+  },
+  {
+    "id": "C126",
+    "categoria": "Abbigliamento e accessori",
+    "descrizione": "giacca invernale da uomo",
+    "prezzo_min": 15,
+    "prezzo_max": 70
+  },
+  {
+    "id": "C127",
+    "categoria": "Abbigliamento e accessori",
+    "descrizione": "giacca invernale da donna",
+    "prezzo_min": 15,
+    "prezzo_max": 75
+  },
+  {
+    "id": "C128",
+    "categoria": "Abbigliamento e accessori",
+    "descrizione": "scarpe sportive da corsa",
+    "prezzo_min": 12,
+    "prezzo_max": 55
+  },
+  {
+    "id": "C129",
+    "categoria": "Abbigliamento e accessori",
+    "descrizione": "scarpe da trekking usate",
+    "prezzo_min": 15,
+    "prezzo_max": 65
+  },
+  {
+    "id": "C130",
+    "categoria": "Abbigliamento e accessori",
+    "descrizione": "zaino da viaggio capiente",
+    "prezzo_min": 12,
+    "prezzo_max": 55
+  },
+  {
+    "id": "C131",
+    "categoria": "Abbigliamento e accessori",
+    "descrizione": "borsa a tracolla in pelle",
+    "prezzo_min": 10,
+    "prezzo_max": 60
+  },
+  {
+    "id": "C132",
+    "categoria": "Abbigliamento e accessori",
+    "descrizione": "cappotto di lana lungo",
+    "prezzo_min": 20,
+    "prezzo_max": 90
+  },
+  {
+    "id": "C133",
+    "categoria": "Abbigliamento e accessori",
+    "descrizione": "piumino leggero da mezza stagione",
+    "prezzo_min": 18,
+    "prezzo_max": 75
+  },
+  {
+    "id": "C134",
+    "categoria": "Abbigliamento e accessori",
+    "descrizione": "jeans slim taglia media",
+    "prezzo_min": 8,
+    "prezzo_max": 28
+  },
+  {
+    "id": "C135",
+    "categoria": "Abbigliamento e accessori",
+    "descrizione": "pantaloni di cotone beige",
+    "prezzo_min": 8,
+    "prezzo_max": 25
+  },
+  {
+    "id": "C136",
+    "categoria": "Abbigliamento e accessori",
+    "descrizione": "orologio analogico da polso",
+    "prezzo_min": 12,
+    "prezzo_max": 80
+  },
+  {
+    "id": "C137",
+    "categoria": "Abbigliamento e accessori",
+    "descrizione": "cintura in pelle da uomo",
+    "prezzo_min": 8,
+    "prezzo_max": 25
+  },
+  {
+    "id": "C138",
+    "categoria": "Abbigliamento e accessori",
+    "descrizione": "stivali di pelle impermeabili",
+    "prezzo_min": 15,
+    "prezzo_max": 65
+  },
+  {
+    "id": "C139",
+    "categoria": "Abbigliamento e accessori",
+    "descrizione": "scarpe da ginnastica bianche",
+    "prezzo_min": 10,
+    "prezzo_max": 45
+  },
+  {
+    "id": "C140",
+    "categoria": "Abbigliamento e accessori",
+    "descrizione": "maglione in lana merino",
+    "prezzo_min": 10,
+    "prezzo_max": 40
+  },
+  {
+    "id": "C141",
+    "categoria": "Abbigliamento e accessori",
+    "descrizione": "camicia di lino estiva",
+    "prezzo_min": 8,
+    "prezzo_max": 22
+  },
+  {
+    "id": "C142",
+    "categoria": "Abbigliamento e accessori",
+    "descrizione": "abito elegante da uomo",
+    "prezzo_min": 18,
+    "prezzo_max": 80
+  },
+  {
+    "id": "C143",
+    "categoria": "Abbigliamento e accessori",
+    "descrizione": "vestito da sera usato",
+    "prezzo_min": 12,
+    "prezzo_max": 55
+  },
+  {
+    "id": "C144",
+    "categoria": "Abbigliamento e accessori",
+    "descrizione": "sciarpa di cachemire usata",
+    "prezzo_min": 8,
+    "prezzo_max": 35
+  },
+  {
+    "id": "C145",
+    "categoria": "Abbigliamento e accessori",
+    "descrizione": "cappello invernale in lana",
+    "prezzo_min": 5,
+    "prezzo_max": 18
+  },
+  {
+    "id": "C146",
+    "categoria": "Abbigliamento e accessori",
+    "descrizione": "occhiali da sole usati",
+    "prezzo_min": 8,
+    "prezzo_max": 35
+  },
+  {
+    "id": "C147",
+    "categoria": "Abbigliamento e accessori",
+    "descrizione": "portafoglio in pelle piccolo",
+    "prezzo_min": 5,
+    "prezzo_max": 20
+  },
+  {
+    "id": "C148",
+    "categoria": "Abbigliamento e accessori",
+    "descrizione": "valigia rigida media usata",
+    "prezzo_min": 15,
+    "prezzo_max": 65
+  },
+  {
+    "id": "C149",
+    "categoria": "Abbigliamento e accessori",
+    "descrizione": "ombrello automatico pieghevole",
+    "prezzo_min": 5,
+    "prezzo_max": 15
+  },
+  {
+    "id": "C150",
+    "categoria": "Abbigliamento e accessori",
+    "descrizione": "guanti in pelle foderati",
+    "prezzo_min": 8,
+    "prezzo_max": 25
+  },
+  {
+    "id": "C151",
+    "categoria": "Motori",
+    "descrizione": "utilitaria a benzina usata",
+    "prezzo_min": 1500,
+    "prezzo_max": 6000
+  },
+  {
+    "id": "C152",
+    "categoria": "Motori",
+    "descrizione": "utilitaria diesel usata",
+    "prezzo_min": 1400,
+    "prezzo_max": 5500
+  },
+  {
+    "id": "C153",
+    "categoria": "Motori",
+    "descrizione": "scooter 125 usato",
+    "prezzo_min": 450,
+    "prezzo_max": 1800
+  },
+  {
+    "id": "C154",
+    "categoria": "Motori",
+    "descrizione": "moto stradale media cilindrata",
+    "prezzo_min": 1200,
+    "prezzo_max": 4500
+  },
+  {
+    "id": "C155",
+    "categoria": "Motori",
+    "descrizione": "set pneumatici estivi usati",
+    "prezzo_min": 40,
+    "prezzo_max": 140
+  },
+  {
+    "id": "C156",
+    "categoria": "Motori",
+    "descrizione": "set pneumatici invernali usati",
+    "prezzo_min": 50,
+    "prezzo_max": 170
+  },
+  {
+    "id": "C157",
+    "categoria": "Motori",
+    "descrizione": "casco integrale da moto",
+    "prezzo_min": 35,
+    "prezzo_max": 160
+  },
+  {
+    "id": "C158",
+    "categoria": "Motori",
+    "descrizione": "casco jet per scooter",
+    "prezzo_min": 20,
+    "prezzo_max": 90
+  },
+  {
+    "id": "C159",
+    "categoria": "Motori",
+    "descrizione": "portapacchi da tetto per auto",
+    "prezzo_min": 25,
+    "prezzo_max": 110
+  },
+  {
+    "id": "C160",
+    "categoria": "Motori",
+    "descrizione": "box da tetto rigido",
+    "prezzo_min": 40,
+    "prezzo_max": 160
+  },
+  {
+    "id": "C161",
+    "categoria": "Motori",
+    "descrizione": "batteria per auto usata",
+    "prezzo_min": 20,
+    "prezzo_max": 70
+  },
+  {
+    "id": "C162",
+    "categoria": "Motori",
+    "descrizione": "caricabatterie auto portatile",
+    "prezzo_min": 15,
+    "prezzo_max": 55
+  },
+  {
+    "id": "C163",
+    "categoria": "Motori",
+    "descrizione": "cerchi in lega usati",
+    "prezzo_min": 70,
+    "prezzo_max": 280
+  },
+  {
+    "id": "C164",
+    "categoria": "Motori",
+    "descrizione": "catene da neve per auto",
+    "prezzo_min": 15,
+    "prezzo_max": 50
+  },
+  {
+    "id": "C165",
+    "categoria": "Motori",
+    "descrizione": "portabiciclette da gancio di traino",
+    "prezzo_min": 35,
+    "prezzo_max": 140
+  },
+  {
+    "id": "C166",
+    "categoria": "Motori",
+    "descrizione": "telo copriauto impermeabile",
+    "prezzo_min": 12,
+    "prezzo_max": 40
+  },
+  {
+    "id": "C167",
+    "categoria": "Motori",
+    "descrizione": "autoradio usata con vivavoce",
+    "prezzo_min": 15,
+    "prezzo_max": 70
+  },
+  {
+    "id": "C168",
+    "categoria": "Motori",
+    "descrizione": "altoparlanti per portiere auto",
+    "prezzo_min": 12,
+    "prezzo_max": 50
+  },
+  {
+    "id": "C169",
+    "categoria": "Motori",
+    "descrizione": "fari anteriori led usati",
+    "prezzo_min": 30,
+    "prezzo_max": 120
+  },
+  {
+    "id": "C170",
+    "categoria": "Motori",
+    "descrizione": "specchietto retrovisore destro usato",
+    "prezzo_min": 15,
+    "prezzo_max": 45
+  },
+  {
+    "id": "C171",
+    "categoria": "Motori",
+    "descrizione": "pastiglie freno anteriori",
+    "prezzo_min": 10,
+    "prezzo_max": 35
+  },
+  {
+    "id": "C172",
+    "categoria": "Motori",
+    "descrizione": "filtro abitacolo per auto",
+    "prezzo_min": 5,
+    "prezzo_max": 15
+  },
+  {
+    "id": "C173",
+    "categoria": "Motori",
+    "descrizione": "kit attrezzi per auto",
+    "prezzo_min": 12,
+    "prezzo_max": 45
+  },
+  {
+    "id": "C174",
+    "categoria": "Motori",
+    "descrizione": "rimorchio appendice usato",
+    "prezzo_min": 200,
+    "prezzo_max": 800
+  },
+  {
+    "id": "C175",
+    "categoria": "Motori",
+    "descrizione": "quad fuoristrada usato",
+    "prezzo_min": 800,
+    "prezzo_max": 2500
+  },
+  {
+    "id": "C176",
+    "categoria": "Bambini",
+    "descrizione": "passeggino leggero pieghevole",
+    "prezzo_min": 25,
+    "prezzo_max": 110
+  },
+  {
+    "id": "C177",
+    "categoria": "Bambini",
+    "descrizione": "passeggino trio con navicella",
+    "prezzo_min": 50,
+    "prezzo_max": 200
+  },
+  {
+    "id": "C178",
+    "categoria": "Bambini",
+    "descrizione": "seggiolone pappa in legno",
+    "prezzo_min": 12,
+    "prezzo_max": 45
+  },
+  {
+    "id": "C179",
+    "categoria": "Bambini",
+    "descrizione": "seggiolino auto gruppo uno",
+    "prezzo_min": 15,
+    "prezzo_max": 70
+  },
+  {
+    "id": "C180",
+    "categoria": "Bambini",
+    "descrizione": "culla in legno bianca",
+    "prezzo_min": 25,
+    "prezzo_max": 110
+  },
+  {
+    "id": "C181",
+    "categoria": "Bambini",
+    "descrizione": "lettino con sponde in legno",
+    "prezzo_min": 35,
+    "prezzo_max": 140
+  },
+  {
+    "id": "C182",
+    "categoria": "Bambini",
+    "descrizione": "triciclo per bambino piccolo",
+    "prezzo_min": 10,
+    "prezzo_max": 40
+  },
+  {
+    "id": "C183",
+    "categoria": "Bambini",
+    "descrizione": "monopattino bambino tre ruote",
+    "prezzo_min": 10,
+    "prezzo_max": 35
+  },
+  {
+    "id": "C184",
+    "categoria": "Bambini",
+    "descrizione": "zaino per scuola elementare",
+    "prezzo_min": 6,
+    "prezzo_max": 22
+  },
+  {
+    "id": "C185",
+    "categoria": "Bambini",
+    "descrizione": "astuccio scolastico completo",
+    "prezzo_min": 4,
+    "prezzo_max": 12
+  },
+  {
+    "id": "C186",
+    "categoria": "Bambini",
+    "descrizione": "peluche grande e morbido",
+    "prezzo_min": 5,
+    "prezzo_max": 18
+  },
+  {
+    "id": "C187",
+    "categoria": "Bambini",
+    "descrizione": "bambola con vestiti di ricambio",
+    "prezzo_min": 6,
+    "prezzo_max": 25
+  },
+  {
+    "id": "C188",
+    "categoria": "Bambini",
+    "descrizione": "box pieghevole per neonato",
+    "prezzo_min": 15,
+    "prezzo_max": 50
+  },
+  {
+    "id": "C189",
+    "categoria": "Bambini",
+    "descrizione": "fasciatoio con vaschetta",
+    "prezzo_min": 12,
+    "prezzo_max": 45
+  },
+  {
+    "id": "C190",
+    "categoria": "Bambini",
+    "descrizione": "sdraietta reclinabile per neonato",
+    "prezzo_min": 10,
+    "prezzo_max": 40
+  },
+  {
+    "id": "C191",
+    "categoria": "Bambini",
+    "descrizione": "girello con ruote e giochi",
+    "prezzo_min": 8,
+    "prezzo_max": 30
+  },
+  {
+    "id": "C192",
+    "categoria": "Bambini",
+    "descrizione": "bicicletta bambino con rotelle",
+    "prezzo_min": 20,
+    "prezzo_max": 70
+  },
+  {
+    "id": "C193",
+    "categoria": "Bambini",
+    "descrizione": "casco bici per bambino",
+    "prezzo_min": 6,
+    "prezzo_max": 22
+  },
+  {
+    "id": "C194",
+    "categoria": "Bambini",
+    "descrizione": "giocattolo in legno educativo",
+    "prezzo_min": 5,
+    "prezzo_max": 18
+  },
+  {
+    "id": "C195",
+    "categoria": "Bambini",
+    "descrizione": "pista per macchinine con anello",
+    "prezzo_min": 6,
+    "prezzo_max": 25
+  },
+  {
+    "id": "C196",
+    "categoria": "Bambini",
+    "descrizione": "puzzle in legno grandi pezzi",
+    "prezzo_min": 4,
+    "prezzo_max": 14
+  },
+  {
+    "id": "C197",
+    "categoria": "Bambini",
+    "descrizione": "costume carnevale per bambino",
+    "prezzo_min": 6,
+    "prezzo_max": 22
+  },
+  {
+    "id": "C198",
+    "categoria": "Bambini",
+    "descrizione": "sedia evolutiva da tavolo",
+    "prezzo_min": 15,
+    "prezzo_max": 60
+  },
+  {
+    "id": "C199",
+    "categoria": "Bambini",
+    "descrizione": "materasso per lettino bambino",
+    "prezzo_min": 12,
+    "prezzo_max": 45
+  },
+  {
+    "id": "C200",
+    "categoria": "Bambini",
+    "descrizione": "zanzariera per passeggino",
+    "prezzo_min": 4,
+    "prezzo_max": 12
+  },
+  {
+    "id": "C201",
+    "categoria": "Libri musica e hobby",
+    "descrizione": "chitarra acustica usata",
+    "prezzo_min": 35,
+    "prezzo_max": 160
+  },
+  {
+    "id": "C202",
+    "categoria": "Libri musica e hobby",
+    "descrizione": "chitarra elettrica usata",
+    "prezzo_min": 60,
+    "prezzo_max": 250
+  },
+  {
+    "id": "C203",
+    "categoria": "Libri musica e hobby",
+    "descrizione": "violino da studio usato",
+    "prezzo_min": 80,
+    "prezzo_max": 300
+  },
+  {
+    "id": "C204",
+    "categoria": "Libri musica e hobby",
+    "descrizione": "violino per studenti principianti",
+    "prezzo_min": 25,
+    "prezzo_max": 100
+  },
+  {
+    "id": "C205",
+    "categoria": "Libri musica e hobby",
+    "descrizione": "romanzo giallo tascabile usato",
+    "prezzo_min": 2,
+    "prezzo_max": 7
+  },
+  {
+    "id": "C206",
+    "categoria": "Libri musica e hobby",
+    "descrizione": "saggio storico in brossura",
+    "prezzo_min": 3,
+    "prezzo_max": 12
+  },
+  {
+    "id": "C207",
+    "categoria": "Libri musica e hobby",
+    "descrizione": "set acquerelli per pittura",
+    "prezzo_min": 6,
+    "prezzo_max": 25
+  },
+  {
+    "id": "C208",
+    "categoria": "Libri musica e hobby",
+    "descrizione": "set colori a olio",
+    "prezzo_min": 10,
+    "prezzo_max": 35
+  },
+  {
+    "id": "C209",
+    "categoria": "Libri musica e hobby",
+    "descrizione": "album fotografico da collezione",
+    "prezzo_min": 5,
+    "prezzo_max": 20
+  },
+  {
+    "id": "C210",
+    "categoria": "Libri musica e hobby",
+    "descrizione": "raccolta fumetti cartonati usati",
+    "prezzo_min": 8,
+    "prezzo_max": 35
+  },
+  {
+    "id": "C211",
+    "categoria": "Libri musica e hobby",
+    "descrizione": "telescopio per principianti",
+    "prezzo_min": 40,
+    "prezzo_max": 160
+  },
+  {
+    "id": "C212",
+    "categoria": "Libri musica e hobby",
+    "descrizione": "binocolo compatto per osservazione",
+    "prezzo_min": 20,
+    "prezzo_max": 90
+  },
+  {
+    "id": "C213",
+    "categoria": "Libri musica e hobby",
+    "descrizione": "macchina da cucire usata",
+    "prezzo_min": 30,
+    "prezzo_max": 120
+  },
+  {
+    "id": "C214",
+    "categoria": "Libri musica e hobby",
+    "descrizione": "kit cucito con accessori",
+    "prezzo_min": 6,
+    "prezzo_max": 22
+  },
+  {
+    "id": "C215",
+    "categoria": "Libri musica e hobby",
+    "descrizione": "tastiera musicale per principianti",
+    "prezzo_min": 25,
+    "prezzo_max": 100
+  },
+  {
+    "id": "C216",
+    "categoria": "Libri musica e hobby",
+    "descrizione": "amplificatore per chitarra usato",
+    "prezzo_min": 35,
+    "prezzo_max": 140
+  },
+  {
+    "id": "C217",
+    "categoria": "Libri musica e hobby",
+    "descrizione": "vinile di musica rock usato",
+    "prezzo_min": 4,
+    "prezzo_max": 22
+  },
+  {
+    "id": "C218",
+    "categoria": "Libri musica e hobby",
+    "descrizione": "giradischi vintage funzionante",
+    "prezzo_min": 40,
+    "prezzo_max": 180
+  },
+  {
+    "id": "C219",
+    "categoria": "Libri musica e hobby",
+    "descrizione": "lettore cd da casa usato",
+    "prezzo_min": 10,
+    "prezzo_max": 45
+  },
+  {
+    "id": "C220",
+    "categoria": "Libri musica e hobby",
+    "descrizione": "spartiti musicali per pianoforte",
+    "prezzo_min": 3,
+    "prezzo_max": 15
+  },
+  {
+    "id": "C221",
+    "categoria": "Libri musica e hobby",
+    "descrizione": "set pennelli per pittura",
+    "prezzo_min": 4,
+    "prezzo_max": 16
+  },
+  {
+    "id": "C222",
+    "categoria": "Libri musica e hobby",
+    "descrizione": "cavalletto da pittura pieghevole",
+    "prezzo_min": 12,
+    "prezzo_max": 45
+  },
+  {
+    "id": "C223",
+    "categoria": "Libri musica e hobby",
+    "descrizione": "kit modellismo navale in legno",
+    "prezzo_min": 10,
+    "prezzo_max": 40
+  },
+  {
+    "id": "C224",
+    "categoria": "Libri musica e hobby",
+    "descrizione": "scacchiera in legno con pezzi",
+    "prezzo_min": 8,
+    "prezzo_max": 32
+  },
+  {
+    "id": "C225",
+    "categoria": "Libri musica e hobby",
+    "descrizione": "enciclopedia illustrata usata",
+    "prezzo_min": 10,
+    "prezzo_max": 40
+  },
+  {
+    "id": "C226",
+    "categoria": "Giardino e fai da te",
+    "descrizione": "tosaerba elettrico con cavo",
+    "prezzo_min": 35,
+    "prezzo_max": 130
+  },
+  {
+    "id": "C227",
+    "categoria": "Giardino e fai da te",
+    "descrizione": "tosaerba a batteria usato",
+    "prezzo_min": 60,
+    "prezzo_max": 200
+  },
+  {
+    "id": "C228",
+    "categoria": "Giardino e fai da te",
+    "descrizione": "decespugliatore a scoppio usato",
+    "prezzo_min": 40,
+    "prezzo_max": 150
+  },
+  {
+    "id": "C229",
+    "categoria": "Giardino e fai da te",
+    "descrizione": "tagliasiepi elettrico telescopico",
+    "prezzo_min": 20,
+    "prezzo_max": 80
+  },
+  {
+    "id": "C230",
+    "categoria": "Giardino e fai da te",
+    "descrizione": "trapano avvitatore a batteria",
+    "prezzo_min": 22,
+    "prezzo_max": 85
+  },
+  {
+    "id": "C231",
+    "categoria": "Giardino e fai da te",
+    "descrizione": "tassellatore elettrico usato",
+    "prezzo_min": 40,
+    "prezzo_max": 140
+  },
+  {
+    "id": "C232",
+    "categoria": "Giardino e fai da te",
+    "descrizione": "scala telescopica in alluminio",
+    "prezzo_min": 35,
+    "prezzo_max": 140
+  },
+  {
+    "id": "C233",
+    "categoria": "Giardino e fai da te",
+    "descrizione": "scala a pioli in legno",
+    "prezzo_min": 12,
+    "prezzo_max": 45
+  },
+  {
+    "id": "C234",
+    "categoria": "Giardino e fai da te",
+    "descrizione": "tavolo da giardino in legno",
+    "prezzo_min": 35,
+    "prezzo_max": 160
+  },
+  {
+    "id": "C235",
+    "categoria": "Giardino e fai da te",
+    "descrizione": "set sedie da giardino impilabili",
+    "prezzo_min": 18,
+    "prezzo_max": 70
+  },
+  {
+    "id": "C236",
+    "categoria": "Giardino e fai da te",
+    "descrizione": "vaso in terracotta grande",
+    "prezzo_min": 6,
+    "prezzo_max": 25
+  },
+  {
+    "id": "C237",
+    "categoria": "Giardino e fai da te",
+    "descrizione": "fioriera rettangolare in plastica",
+    "prezzo_min": 6,
+    "prezzo_max": 22
+  },
+  {
+    "id": "C238",
+    "categoria": "Giardino e fai da te",
+    "descrizione": "idropulitrice ad acqua fredda",
+    "prezzo_min": 40,
+    "prezzo_max": 150
+  },
+  {
+    "id": "C239",
+    "categoria": "Giardino e fai da te",
+    "descrizione": "soffiatore per foglie elettrico",
+    "prezzo_min": 20,
+    "prezzo_max": 70
+  },
+  {
+    "id": "C240",
+    "categoria": "Giardino e fai da te",
+    "descrizione": "motosega da potatura usata",
+    "prezzo_min": 45,
+    "prezzo_max": 170
+  },
+  {
+    "id": "C241",
+    "categoria": "Giardino e fai da te",
+    "descrizione": "cesoie da potatura professionali",
+    "prezzo_min": 6,
+    "prezzo_max": 22
+  },
+  {
+    "id": "C242",
+    "categoria": "Giardino e fai da te",
+    "descrizione": "compostiera da giardino in plastica",
+    "prezzo_min": 12,
+    "prezzo_max": 40
+  },
+  {
+    "id": "C243",
+    "categoria": "Giardino e fai da te",
+    "descrizione": "serra a tunnel per orto",
+    "prezzo_min": 25,
+    "prezzo_max": 100
+  },
+  {
+    "id": "C244",
+    "categoria": "Giardino e fai da te",
+    "descrizione": "barbecue a gas con ruote",
+    "prezzo_min": 40,
+    "prezzo_max": 180
+  },
+  {
+    "id": "C245",
+    "categoria": "Giardino e fai da te",
+    "descrizione": "barbecue a carbone portatile",
+    "prezzo_min": 12,
+    "prezzo_max": 45
+  },
+  {
+    "id": "C246",
+    "categoria": "Giardino e fai da te",
+    "descrizione": "troncarami telescopico usato",
+    "prezzo_min": 12,
+    "prezzo_max": 42
+  },
+  {
+    "id": "C247",
+    "categoria": "Giardino e fai da te",
+    "descrizione": "carriola in metallo usata",
+    "prezzo_min": 15,
+    "prezzo_max": 48
+  },
+  {
+    "id": "C248",
+    "categoria": "Giardino e fai da te",
+    "descrizione": "tubo per irrigazione con avvolgitubo",
+    "prezzo_min": 10,
+    "prezzo_max": 32
+  },
+  {
+    "id": "C249",
+    "categoria": "Giardino e fai da te",
+    "descrizione": "cassetta attrezzi completa usata",
+    "prezzo_min": 15,
+    "prezzo_max": 55
+  },
+  {
+    "id": "C250",
+    "categoria": "Giardino e fai da te",
+    "descrizione": "banco da lavoro pieghevole",
+    "prezzo_min": 35,
+    "prezzo_max": 140
+  }
+]
